@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="repository.re-touched" name="Re-Touched Repository" version="1.0.0" provider-name="2kAmbitions">
+    <extension point="xbmc.addon.repository" name="Example Repository">
+        <dir>
+            <info compressed="false">https://raw.githubusercontent.com/2kAmbitions/repository.re-touched/main/repo/zips/addons.xml</info>
+            <checksum>https://raw.githubusercontent.com/2kAmbitions/repository.re-touched/main/repo/zips/addons.xml.md5</checksum>
+            <datadir zip="true">https://raw.githubusercontent.com/YOUR_USERNAME/repository.re-touched/main/repo/zips/</datadir>
+        </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">Kodi repository for the Re-Touched touch-friendly skin</summary>
+        <description lang="en_GB">Community-hosted Kodi repository that packages the Re-Touched skin for touchscreen devices. Add this repository as a file source, install the repository add-on once, then install and update Re-Touched from Kodi's Add-on Browser. Re-Touched is a legacy skin originally built for older Kodi versions; compatibility with current Kodi releases is not guaranteed.</description>
+        <disclaimer></disclaimer>
+        <platform>all</platform>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>

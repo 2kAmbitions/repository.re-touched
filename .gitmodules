@@ -1,0 +1,3 @@
+[submodule "repo/skin.re-touched"]
+	path = repo/skin.re-touched
+	url = https://github.com/xbmc/skin.re-touched
