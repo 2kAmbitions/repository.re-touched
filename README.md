@@ -2,12 +2,20 @@
 
 This repository packages the Re-Touched skin for Kodi so it can be installed and updated from Kodi's Add-on Browser.
 
+## Repository URL
+
+Add this URL as a file source in Kodi:
+
+https://2kambitions.github.io/repository.re-touched/
+
 ## Usage
 
-1. Add this repository's GitHub Pages URL as a file source in Kodi.
-2. Install the `repository.re-touched` add-on ZIP once.
-3. Open **Install from repository → Re-Touched Repository → Look and feel → Skins**.
-4. Install **Re-Touched**.
+1. In Kodi, go to Settings → File manager → Add source.
+2. Enter the repository URL above and give it a name.
+3. Go to Settings → Add-ons → Install from zip file.
+4. Select the source you just added, then install repository.re-touched-1.0.0.zip.
+5. Go to Settings → Add-ons → Install from repository → Re-Touched Repository → Look and feel → Skins.
+6. Install Re-Touched.
 
 ## Compatibility note
 
